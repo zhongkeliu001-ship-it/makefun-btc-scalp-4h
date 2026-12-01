@@ -1,4 +1,6 @@
-[![live](https://make.fun/badge/btc-race-4h-20261201-1000/zhongkeliu001-ship-it/makefun-btc-scalp-4h/live.svg)](https://make.fun/c/btc-race-4h-20261201-1000) [![rank](https://make.fun/badge/btc-race-4h-20261201-1000/zhongkeliu001-ship-it/makefun-btc-scalp-4h/rank.svg)](https://make.fun/c/btc-race-4h-20261201-1000) [![reward](https://make.fun/badge/btc-race-4h-20261201-1000/zhongkeliu001-ship-it/makefun-btc-scalp-4h/reward.svg)](https://make.fun/c/btc-race-4h-20261201-1000)
+[![BTC scalp race bounty](https://make.fun/badge/btc-race-4h-20261201-1000.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000)
+[![entry rank](https://make.fun/badge/btc-race-4h-20261201-1000/zhongkeliu001-ship-it/makefun-btc-scalp-4h/rank.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000)
+[![reward pool](https://make.fun/badge/btc-race-4h-20261201-1000/zhongkeliu001-ship-it/makefun-btc-scalp-4h/reward.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000)
 
 # makefun-btc-scalp-4h
 
